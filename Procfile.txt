@@ -1,1 +1,1 @@
-web: gunicorn solar_dashboard_app:app.server
+ web: python solar_dashboard_app.py
